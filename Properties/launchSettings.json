@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "LoftTExt": {
+      "commandName": "Project",
+      "commandLineArgs": "-g T_SP_ESP.TXT"
+    }
+  }
+}
